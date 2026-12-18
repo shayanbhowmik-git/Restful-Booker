@@ -2,6 +2,5 @@ pytest
 playwright
 pytest-xdist
 pytest-html
-allure-pytest
 pytest-rerunfailures
-Faker
+

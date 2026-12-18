@@ -1,9 +1,10 @@
-from api.auth_client import create_token
-from tests.conftest import read_json,base_url
+import pytest
+
+from config import read_json,base_url
 
 
 data = read_json("testdata/post_request_body.json")
-
+@pytest.mark.regression
 def test_negative_create_booking(request_context):
     response = request_context.post(f"{base_url}/booking/negative", data=data)
     assert response.status == 404
